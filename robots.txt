@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://danielveniez.com/sitemap.xml
+
+# AI summary: https://danielveniez.com/llms.txt
