@@ -1,0 +1,21 @@
+/* mobile.css: phone-first layout fixes, added 2026-12-18.
+   Loaded after the page's own styles. Layout only; no content or branding. */
+html{-webkit-text-size-adjust:100%}
+img,video{max-width:100%;height:auto}
+@media (max-width:640px){
+  /* Bigger tap targets in the menu, without making the header much taller */
+  .bar{gap:4px 12px}
+  nav{gap:0 16px}
+  nav a{padding-block:9px}
+  section,.hero{scroll-margin-top:124px}
+  /* Less empty scrolling between sections */
+  .hero{padding-block:36px 44px}
+  .hero .wrap{gap:28px}
+  section{padding-block:44px}
+  .sec-head{flex-wrap:wrap;gap:4px 16px;margin-bottom:24px}
+  .book-grid,.ep,.about{gap:28px}
+  /* "The record" list: label above its line instead of a narrow 150px column */
+  .facts li{grid-template-columns:1fr;gap:2px}
+  .cta{gap:14px 20px}
+  footer .wrap{justify-content:center;text-align:center}
+}
