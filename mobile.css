@@ -18,4 +18,6 @@ img,video{max-width:100%;height:auto}
   .facts li{grid-template-columns:1fr;gap:2px}
   .cta{gap:14px 20px}
   footer .wrap{justify-content:center;text-align:center}
+  /* About photo: a full-width square filled the whole phone screen */
+  .about .portrait-sq{max-width:260px;margin:0 auto}
 }
